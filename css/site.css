@@ -286,8 +286,35 @@ a:hover {
   font-size: 1.25rem;
 }
 
-.soft-cta {
+.creator-note {
   margin-top: 3rem;
+  padding: 1.75rem 0 0;
+  border-top: 1px solid var(--line);
+  max-width: 36rem;
+}
+
+.creator-note h2 {
+  font-family: var(--font-display);
+  font-weight: 560;
+  font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+}
+
+.creator-note p {
+  margin: 0 0 0.85rem;
+  color: var(--ink-soft);
+}
+
+.creator-note .creator-signoff {
+  margin: 0;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.soft-cta {
+  margin-top: 2.5rem;
   padding: 1.75rem 0 0;
   border-top: 1px solid var(--line);
   max-width: 36rem;
