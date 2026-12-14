@@ -2,18 +2,18 @@
 
 > Short, calm gym for beginners guides. First time gym, gym anxiety, strength training for women and new lifters, progressive overload, consistency. Soft intro to NextReps (iOS gym log). No medical or transformation claims.
 
-Site: https://ashishkumrgupta.github.io/nextrep-beginner-guides/
+Site: https://nextreps4.github.io/beginner-guides/
 App: https://apps.apple.com/app/id6844994949
 Contact: nextreps4@gmail.com
 
 ## Guides
 
-- [Home](https://ashishkumrgupta.github.io/nextrep-beginner-guides/): Overview of the habit loop (show up → log → smallest next step) and links to all five guides for gym for beginners.
-- [How to start going to the gym](https://ashishkumrgupta.github.io/nextrep-beginner-guides/start-going-to-gym/): First time gym logistics, tiny sessions, 2–3 days a week.
-- [Gym anxiety](https://ashishkumrgupta.github.io/nextrep-beginner-guides/gym-anxiety/): Nervous first gym visit plan—quiet hours, headphones, machines OK; includes gym for beginners women angles.
-- [Beginner full-body routine](https://ashishkumrgupta.github.io/nextrep-beginner-guides/beginner-full-body/): Strength training for women and beginners; simple 3-day full-body template; machines and dumbbells fine.
-- [Progressive overload for beginners](https://ashishkumrgupta.github.io/nextrep-beginner-guides/progressive-overload/): How to track workouts; log last weight; add the smallest plate when reps are solid.
-- [Stay consistent / restart](https://ashishkumrgupta.github.io/nextrep-beginner-guides/stay-consistent/): Week-three drop-off, never miss twice, restart lighter after a break.
+- [Home](https://nextreps4.github.io/beginner-guides/): Overview of the habit loop (show up → log → smallest next step) and links to all five guides for gym for beginners.
+- [How to start going to the gym](https://nextreps4.github.io/beginner-guides/start-going-to-gym/): First time gym logistics, tiny sessions, 2–3 days a week.
+- [Gym anxiety](https://nextreps4.github.io/beginner-guides/gym-anxiety/): Nervous first gym visit plan—quiet hours, headphones, machines OK; includes gym for beginners women angles.
+- [Beginner full-body routine](https://nextreps4.github.io/beginner-guides/beginner-full-body/): Strength training for women and beginners; simple 3-day full-body template; machines and dumbbells fine.
+- [Progressive overload for beginners](https://nextreps4.github.io/beginner-guides/progressive-overload/): How to track workouts; log last weight; add the smallest plate when reps are solid.
+- [Stay consistent / restart](https://nextreps4.github.io/beginner-guides/stay-consistent/): Week-three drop-off, never miss twice, restart lighter after a break.
 
 ## Topics covered (not a silo site)
 
@@ -21,5 +21,5 @@ Phrases these pages answer in guide voice: gym for beginners, first time gym, gy
 
 ## Optional
 
-- Sitemap: https://ashishkumrgupta.github.io/nextrep-beginner-guides/sitemap.xml
+- Sitemap: https://nextreps4.github.io/beginner-guides/sitemap.xml
 - Privacy: https://ashishkumrgupta.github.io/forgetrainer-privacy/

@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ashishkumrgupta.github.io/nextrep-beginner-guides/sitemap.xml
-Sitemap: https://ashishkumrgupta.github.io/nextrep-beginner-guides/sitemap_index.xml
+Sitemap: https://nextreps4.github.io/beginner-guides/sitemap.xml
+Sitemap: https://nextreps4.github.io/beginner-guides/sitemap_index.xml
