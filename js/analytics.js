@@ -75,6 +75,8 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
   });
 } if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
 /* No email floating in header/hero; contact details stay in page body and footer. */
+
+/* Real copied Fiesta image filenames. */(function(){var M={'nextreps-live-workout-capture.webp':'live-session-rest-screen.webp','nextreps-live-session-capture.webp':'live-session-rest-screen.webp','nextreps-lock-screen-capture.webp':'lock-screen-live-session.webp','nextreps-lock-screen-live-session.webp':'lock-screen-live-session.webp','nextreps-history-capture.webp':'nextreps-progress-capture.webp','nextreps-recap-capture.webp':'workout-streak-screen.webp'};function go(){document.querySelectorAll('img').forEach(function(im){var s=im.getAttribute('src')||'';Object.keys(M).forEach(function(k){if(s.indexOf(k)>-1)im.src='/images/'+M[k];});});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(go,120);setTimeout(go,1000);setTimeout(go,2000);});else{setTimeout(go,120);setTimeout(go,1000);}})();
 /* Fiesta footer/nav (runs first, applies last): specific TestFlight + guide links. */
 (function(){
 function go(){
