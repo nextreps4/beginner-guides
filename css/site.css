@@ -362,3 +362,45 @@ html body .guide-list .num{background:transparent!important;color:var(--lime)!im
 
 
 
+/* === Fiesta exact clone (.fx) === */
+.fx{background:#141a10;color:#eef2e6;font-family:Inter,system-ui,sans-serif}
+.fx-wrap{width:min(600px,92vw);margin:0 auto}
+.fx a{color:#dfe6d2;text-decoration:none}
+.fx-head{display:flex;align-items:center;justify-content:space-between;padding:14px 0;position:relative}
+.fx-logo{width:26px;height:26px;border-radius:7px;background:#a8f03c;color:#141a10;font-weight:900;display:grid;place-items:center;font-size:15px}
+.fx-nav{display:flex;gap:22px;align-items:center;font-size:11px}
+.fx-join{background:#a8f03c!important;color:#141a10!important;font-weight:800;padding:7px 14px;border-radius:999px}
+.fx-burger{display:none;background:none;border:0;color:#eef2e6;font-size:22px;line-height:1;padding:6px;cursor:pointer}
+.fx-hero{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;padding:42px 0 64px}
+.fx-hero h1{font-size:41px;line-height:1.04;letter-spacing:-.035em;margin:0 0 16px;color:#f4f7ee}
+.fx-hero p{font-size:12.5px;line-height:1.55;color:#c3ccb4;margin:0 0 20px;max-width:34ch}
+.fx-btn{display:inline-block;background:#a8f03c;color:#141a10!important;font-weight:800;font-size:11.5px;padding:10px 18px;border-radius:999px}
+.fx-hero img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.fx-sec{padding:8px 0 64px}
+.fx-sec h2,.fx-olive h2,.fx-routine h2{font-size:20px;letter-spacing:-.02em;margin:0 0 26px;color:#f4f7ee}
+.fx-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.fx-step{border-top:1px solid #3a4430;padding-top:12px}
+.fx-step b{color:#a8f03c;font-size:10px}
+.fx-step h3{font-size:13px;margin:8px 0 6px;color:#f4f7ee}
+.fx-step p{font-size:11px;line-height:1.55;color:#aeb9a0;margin:0}
+.fx-olive{background:#2e3822;padding:58px 0 64px}
+.fx-olive img{display:block;width:252px;max-width:80%;margin:0 auto 44px;aspect-ratio:1;object-fit:cover}
+.fx-olive-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:start}
+.fx-olive p{font-size:12px;line-height:1.6;color:#d3dbc4;margin:0}
+.fx-olive .fx-link{font-size:11.5px;color:#eef2e6;text-align:right}
+.fx-routine{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center;padding:64px 0}
+.fx-routine p{font-size:12px;line-height:1.6;color:#b6c0a6}
+.fx-routine img{width:100%;height:300px;object-fit:cover;display:block}
+.fx-cta{border-top:1px solid #3a4430;padding:26px 0 64px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.fx-cta h2{font-size:17px;margin:0 0 6px;color:#f4f7ee}
+.fx-cta p{font-size:11.5px;color:#aeb9a0;margin:0}
+.fx-cta .fx-btns{display:flex;gap:10px;flex:0 0 auto}
+.fx-btn-ghost{display:inline-block;border:1px solid #4a5540;color:#eef2e6!important;font-weight:700;font-size:11.5px;padding:9px 16px;border-radius:999px}
+.fx-foot{border-top:1px solid #2c3524;padding:44px 0 36px;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:24px}
+.fx-foot h3{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#8fa07c;margin:0 0 12px}
+.fx-foot a{display:block;font-size:11px;color:#c3ccb4;padding:3px 0}
+.fx-foot p{font-size:11px;color:#8fa07c;line-height:1.55}
+body.fx-home header.hero,body.fx-home main>section#guides{display:none!important}
+body.fx-home main{width:min(600px,92vw);margin:0 auto}
+body.fx-home article.prose{padding:48px 0}
+@media(max-width:640px){.fx-nav{display:none;position:absolute;top:52px;left:0;right:0;background:#1b2214;border:1px solid #3a4430;border-radius:12px;padding:14px;flex-direction:column;align-items:stretch;gap:4px;z-index:60}.fx-nav.open{display:flex}.fx-nav a{font-size:14px;padding:10px 8px}.fx-join{text-align:center}.fx-burger{display:block}.fx-hero{grid-template-columns:1fr;padding:28px 0 48px}.fx-hero h1{font-size:38px}.fx-steps{grid-template-columns:1fr}.fx-olive-grid,.fx-routine{grid-template-columns:1fr}.fx-olive .fx-link{text-align:left}.fx-cta{flex-direction:column;align-items:flex-start}.fx-foot{grid-template-columns:1fr 1fr}}
