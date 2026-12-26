@@ -188,3 +188,4 @@ details p{color:var(--muted);padding-bottom:1.2rem}
 .brand::before{content:"";width:2rem;height:2rem;border-radius:9px;background:url("/assets/favicon.svg") center/contain no-repeat;box-shadow:none;flex:none}
 .brand::before{background-image:url("/assets/nextreps-logo.svg")}
 @media(max-width:899px){.hero,.page-hero{display:flex;flex-direction:column}.hero .site-header,.page-hero .site-header{order:1;width:min(var(--max),100% - 2.5rem)}.hero-copy,.page-hero-copy{order:2}.hero-media{order:3}}
+.page-hero .hero-media img{content:url("/assets/screenshot-progress.jpg")}
