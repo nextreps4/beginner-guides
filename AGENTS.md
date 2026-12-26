@@ -8,7 +8,7 @@ Guidance for any agent or developer working in this repository. Read this before
 - NextReps is a calm iOS gym log **for beginners only** (and people returning after a break). Tagline: **“Log it. Lift it. Next rep.”**
 - The app is in **beta on TestFlight**: https://testflight.apple.com/join/G5X8vWtJ — this is the primary CTA everywhere.
 - **Do not state or imply a launch date.** Do not invent pricing, features, testimonials, download counts or medical claims.
-- **Faceless brand:** no founder photos, no personal socials, no “about the maker” framing. Contact is support@nextreps.app. Official brand profiles are Instagram @nextreps.app, TikTok @nextreps.app, and YouTube @nextrepsapp.
+- **Faceless brand:** no founder photos, no personal socials, no “about the maker” framing. Contact is support@nextreps.app. Official brand profiles are Instagram @nextreps.app and TikTok @nextreps.app.
 - Support page: /support/ · Privacy page: /privacy/ (NextReps was previously presented as ForgeTrainer — do not link to old ForgeTrainer URLs; point privacy links to /privacy/).
 
 ## Design — match the app exactly
@@ -58,7 +58,7 @@ Guidance for any agent or developer working in this repository. Read this before
 This section supersedes the earlier "no about the maker framing" line above.
 
 - `/about/` is the founder page for **Ashish Gupta**. Approved story: trained for about four months, stopped (no clear direction, no easy schedule to follow, tried many workout apps), then restarted as a beginner. He works full-time as a developer and builds NextReps alongside his job.
-- Still **faceless**: no founder photo, no personal social accounts, no personal-brand framing. Only NextReps brand profiles (Instagram @nextreps.app, TikTok @nextreps.app, YouTube @nextrepsapp) in links and Organization `sameAs` schema.
+- Still **faceless**: no founder photo, no personal social accounts, no personal-brand framing. Only NextReps brand profiles (Instagram @nextreps.app, TikTok @nextreps.app) in links and Organization `sameAs` schema.
 - The about page carries Person (Ashish Gupta) + Organization schema, app screenshots and the TestFlight CTA. Keep it in `sitemap.xml` and `llms.txt`, and keep the sitewide About menu/footer link.
 - Homepage stays app-first: TestFlight is the primary CTA, screenshots stay prominent, and the maker note links to `/about/`.
 - Current TestFlight link used on the site: https://testflight.apple.com/join/G5X8vWtJ
