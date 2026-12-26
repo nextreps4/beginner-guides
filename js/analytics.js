@@ -107,3 +107,31 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
   });
 } if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
 (function(){function go(){document.querySelectorAll('footer').forEach(function(f){var n=f.previousSibling;while(n&&n.nodeType===3){var p=n.previousSibling;if(/^[\s>]+$/.test(n.textContent))n.remove();n=p;}});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
+
+/* About page: add a sitewide internal link to the menu and footer. */
+(function () {
+  function addAboutLink() {
+    var nav = document.querySelector('header nav, nav');
+    if (nav && !nav.querySelector('a[href="/about/"]')) {
+      var a = document.createElement('a');
+      a.href = '/about/';
+      a.textContent = 'About';
+      if (window.location.pathname === '/about/') a.setAttribute('aria-current', 'page');
+      nav.appendChild(a);
+    }
+    var footer = document.querySelector('footer');
+    if (footer && !footer.querySelector('a[href="/about/"]')) {
+      var host = footer.querySelector('p') || footer;
+      host.appendChild(document.createTextNode(' \u00b7 '));
+      var f = document.createElement('a');
+      f.href = '/about/';
+      f.textContent = 'About';
+      host.appendChild(f);
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', addAboutLink);
+  } else {
+    addAboutLink();
+  }
+})();
