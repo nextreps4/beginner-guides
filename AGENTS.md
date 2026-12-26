@@ -52,3 +52,13 @@ Guidance for any agent or developer working in this repository. Read this before
 - Deploys are fast, but the CDN caches CSS/JS/HTML for several minutes. After committing, **wait and reload** before concluding a change did not work; verify on the live site (https://nextreps.app/), not just the repo.
 - Cache can briefly serve a mix of old and new files (e.g. new HTML with old CSS). Re-check after a few minutes before making further “fixes”.
 - Avoid cache-busting query strings in committed HTML; let the CDN expire naturally.
+
+## Founder / about page (agreed 2026-12-26)
+
+This section supersedes the earlier "no about the maker framing" line above.
+
+- `/about/` is the founder page for **Ashish Gupta**. Approved story: trained for about four months, stopped (no clear direction, no easy schedule to follow, tried many workout apps), then restarted as a beginner. He works full-time as a developer and builds NextReps alongside his job.
+- Still **faceless**: no founder photo, no personal social accounts, no personal-brand framing. Only NextReps brand profiles (Instagram @nextreps.app, TikTok @nextreps.app, YouTube @nextrepsapp) in links and Organization `sameAs` schema.
+- The about page carries Person (Ashish Gupta) + Organization schema, app screenshots and the TestFlight CTA. Keep it in `sitemap.xml` and `llms.txt`, and keep the sitewide About menu/footer link added by `js/analytics.js`.
+- Homepage stays app-first: TestFlight is the primary CTA, screenshots stay prominent, and the maker note links to `/about/`.
+- Current TestFlight link used on the site: https://testflight.apple.com/join/nM5j8zHk
