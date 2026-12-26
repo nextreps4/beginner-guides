@@ -26,3 +26,33 @@
 })();
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href*="testflight.apple.com"]');if(a&&window.gtag){window.gtag("event","testflight_click",{link_url:a.href,page_path:location.pathname});}});
 
+/* NextReps continuity: same logo, menu order, breadcrumbs and footer on every page. */
+(function(){
+  var MENU=[['Home','/'],['Beginner Gym App','/beginner-gym-app/'],['Guides','/#guides'],['Support','/support/'],['Privacy','/privacy/'],['Join Beta','https://testflight.apple.com/join/G5X8vWtJ']];
+  var path=window.location.pathname;
+  function navHTML(cls){return '<nav class="'+cls+'" aria-label="Main">'+MENU.map(function(m){var cur=(m[1]===path)?' aria-current="page"':'';return '<a href="'+m[1]+'"'+cur+'>'+m[0]+'</a>';}).join('')+'</nav>';}
+  function ready(fn){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fn);else fn();}
+  ready(function(){
+    var style=document.createElement('style');
+    style.textContent='.nav a[aria-current="page"]{color:#00e065;border-color:rgba(0,224,101,.45);background:rgba(0,224,101,.12)}.footer-nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin:1rem 0}.footer-brand{color:#fff;font-weight:900;font-size:1.25rem;letter-spacing:-.03em}.footer-tag{color:#a7b0aa;margin:.25rem 0 0}';
+    document.head.appendChild(style);
+    document.querySelectorAll('.site-header').forEach(function(h){
+      h.innerHTML='<a class="brand" href="/" aria-label="NextReps home">NextReps</a>'+navHTML('nav');
+    });
+    if(path!=='/'){
+      var copy=document.querySelector('.page-hero-copy,.hero-copy');
+      var existing=document.querySelector('.crumbs,.breadcrumbs');
+      var label=(document.querySelector('h1')||{}).textContent||document.title;
+      label=label.trim().replace(/\s+/g,' '); if(label.length>64)label=label.slice(0,61)+'…';
+      var crumbs='<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <span aria-current="page">'+label.replace(/</g,'&lt;')+'</span></nav>';
+      if(existing){existing.outerHTML=crumbs;}
+      else if(copy){copy.insertAdjacentHTML('afterbegin',crumbs);}
+    }
+    var footers=document.querySelectorAll('footer');
+    footers.forEach(function(f,i){
+      if(i>0){f.remove();return;}
+      f.className='site-footer';
+      f.innerHTML='<div class="inner"><p class="footer-brand">NextReps</p><p class="footer-tag">Log it. Lift it. Next rep. A calm gym log for beginners.</p>'+navHTML('footer-nav')+'<p><a href="mailto:support@nextreps.app">support@nextreps.app</a> · <a href="https://www.instagram.com/nextrepss/">Instagram @nextrepss</a></p></div>';
+    });
+  });
+})();
