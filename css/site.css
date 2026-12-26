@@ -206,3 +206,80 @@ html body .nav a:last-child{background:var(--green)!important;color:#04150a!impo
 html body a[class*="cta"],html body a[class*="button"],html body a[class*="btn"],html body .prose a[href*="testflight"],html body .page-hero-copy a[href*="testflight"],html body .hero-copy a[href*="testflight"]{background:var(--green)!important;color:#04150a!important}
 html body a[class*="ghost"]{background:transparent!important;color:#fff!important}
 html body .kicker,html body .eyebrow,html body .brand-hero{color:var(--green)!important}
+
+/* ===== Responsive container layer (2026-12-26) =====
+   One centred 1120px container on every page, including ultrawide.
+   Earlier patch layers used mixed widths (72rem, 760px prose, full-bleed
+   sections), so section edges did not line up on wide screens. */
+:root{--max:1120px;--gutter:24px}
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+body{margin:0}
+img,video,iframe{max-width:100%}
+
+/* The container: nav, hero, main, sections and footer all share edges. */
+.wrap,.container,.hero,.page-hero,.site-header,main,
+body>header,body>section,body>article,
+.site-footer .inner,footer .inner,body>footer:not(.site-footer){
+  width:min(var(--max),100%);
+  max-width:var(--max);
+  margin-left:auto;margin-right:auto;
+  padding-left:var(--gutter);padding-right:var(--gutter);
+  box-sizing:border-box;
+}
+/* Full-bleed footer background, centred inner content. */
+.site-footer,body>footer.site-footer{width:100%;max-width:none;margin-left:0;margin-right:0;padding-left:0;padding-right:0}
+/* Nested containers must not shrink or re-pad: edges stay aligned. */
+main .wrap,main .container,main section,main article,
+.wrap .wrap,.wrap .container,.container .wrap,.container .container,
+.hero .site-header,.page-hero .site-header,section .wrap,article .wrap{
+  width:100%;max-width:none;margin-left:0;margin-right:0;
+  padding-left:0;padding-right:0;
+}
+/* Consistent vertical rhythm for sections. */
+main>section,body>section,.wrap>section{padding-top:clamp(2.5rem,6vw,4.5rem);padding-bottom:clamp(2.5rem,6vw,4.5rem)}
+main{padding-top:clamp(1.5rem,4vw,3rem);padding-bottom:clamp(2.5rem,6vw,4.5rem)}
+
+/* Nav: brand left, links right, same container edges as content. */
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:1rem 1.5rem;flex-wrap:wrap;padding-top:1rem;padding-bottom:1rem}
+.hero .site-header,.page-hero .site-header{grid-column:1/-1;padding-top:.5rem}
+.site-header nav,.site-nav,header nav{display:flex;align-items:center;gap:.35rem .9rem;flex-wrap:wrap;margin-left:auto}
+
+/* Hero: two aligned columns on desktop, stacked below. */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(2rem,5vw,4rem);align-items:center}
+.hero-copy{min-width:0;max-width:38rem}
+.hero-phone,.hero-media{justify-self:end;width:min(360px,100%);margin-left:auto;margin-right:0}
+.hero-phone img,.hero-media img{width:100%;height:auto;display:block}
+.page-hero{display:block}
+
+/* Guides / cards grid. */
+.guides,.guide-grid,.cards,.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;width:100%}
+.guides>*,.guide-grid>*,.cards>*,.card-grid>*{min-width:0}
+
+/* Prose and maker note share the container's left edge;
+   only the text measure is capped, not the block position. */
+.prose,article.prose{width:100%;max-width:none;margin-left:0;margin-right:0}
+.prose p,.prose li{max-width:72ch}
+.creator-note,.maker-note,.about-maker{width:100%;max-width:none;margin-left:0;margin-right:0;box-sizing:border-box}
+
+@media (max-width:1023px){
+  .guides,.guide-grid,.cards,.card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:2rem}
+  .hero-copy{max-width:none}
+  .hero-phone,.hero-media{justify-self:center;margin-left:auto;margin-right:auto}
+}
+@media (max-width:640px){
+  :root{--gutter:20px}
+  .guides,.guide-grid,.cards,.card-grid{grid-template-columns:minmax(0,1fr)}
+  .site-header{justify-content:flex-start}
+  .site-header nav,.site-nav,header nav{margin-left:0;width:100%}
+}
+/* Guide list / related blocks use the same grid and edges. */
+.guide-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;width:100%;padding-left:0;padding-right:0}
+.guide-list>*{min-width:0}
+.related,.next-steps,.article,.topbar{width:min(var(--max),100%);max-width:var(--max);margin-left:auto;margin-right:auto;padding-left:var(--gutter);padding-right:var(--gutter);box-sizing:border-box}
+main .related,main .next-steps,main .article,.wrap .related,.wrap .next-steps{width:100%;max-width:none;margin-left:0;margin-right:0;padding-left:0;padding-right:0}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem 1.5rem;flex-wrap:wrap}
+@media (max-width:1023px){.guide-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.guide-list{grid-template-columns:minmax(0,1fr)}}
