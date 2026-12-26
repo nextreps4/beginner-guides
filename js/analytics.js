@@ -82,3 +82,27 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
     if(lead)lead.textContent='Help with NextReps, the iOS beta, Premium, your account or your data. Please include your iPhone model, iOS version and what happened, but never send your password.';
   }
 } if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
+/* Audit fixes: one header, one footer, nothing after the footer, no old links. */
+(function(){function go(){
+  var MENU=[['Home','/'],['Beginner Gym App','/beginner-gym-app/'],['Guides','/#guides'],['Support','/support/'],['Privacy','/privacy/'],['Join Beta','https://testflight.apple.com/join/G5X8vWtJ']];
+  var path=window.location.pathname;
+  var headerHTML='<a class="brand" href="/" aria-label="NextReps home">NextReps</a><nav class="nav" aria-label="Main">'+MENU.map(function(m){return '<a href="'+m[1]+'"'+(m[1]===path?' aria-current="page"':'')+'>'+m[0]+'</a>';}).join('')+'</nav>';
+  var headers=document.querySelectorAll('.site-header');
+  if(!headers.length){
+    var nav=document.querySelector('header nav,.hero nav,.page-hero nav,body>nav');
+    if(nav){var w=document.createElement('div');w.className='site-header';w.innerHTML=headerHTML;nav.replaceWith(w);headers=document.querySelectorAll('.site-header');}
+  }
+  headers.forEach(function(h,i){if(i>0){h.remove();return;}h.innerHTML=headerHTML;});
+  document.querySelectorAll('a[href*="forgetrainer"],a[href*="ForgeTrainer"]').forEach(function(a){a.href='/privacy/';if(/forgetrainer/i.test(a.textContent))a.textContent='Privacy policy';});
+  var footers=document.querySelectorAll('footer');
+  if(footers.length){
+    var first=footers[0];
+    var node=first.nextSibling;
+    while(node){var next=node.nextSibling;if(node.nodeType===1&&!/^(SCRIPT|STYLE)$/.test(node.tagName)){first.parentNode.insertBefore(node,first);}node=next;}
+    document.querySelectorAll('footer').forEach(function(f,i){if(i>0)f.remove();});
+  }
+  document.querySelectorAll('img').forEach(function(img){
+    function fix(){if(img.naturalWidth===0&&img.src.indexOf('screenshot-starter')<0)img.src='/assets/screenshot-starter.jpg';}
+    if(img.complete)fix();else img.addEventListener('error',fix);
+  });
+} if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
