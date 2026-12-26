@@ -653,3 +653,8 @@ th { font-weight: 600; }
 @media (max-width: 359px) {
   .footer-email { font-size: .875rem; }
 }
+
+/* Align brand taglines with the NextReps name. */
+.brand-text { display: flex; flex-direction: column; align-items: flex-start; gap: .2rem; min-width: 0; }
+.site-footer .footer-brand { margin-bottom: 0; }
+.site-footer .footer-tag { font-weight: 500; letter-spacing: 0; }
