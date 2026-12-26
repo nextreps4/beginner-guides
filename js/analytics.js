@@ -64,3 +64,13 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
   if(btns[0]){btns[0].textContent='Join the beta on TestFlight';btns[0].href='https://testflight.apple.com/join/G5X8vWtJ';}
   if(btns[1]){btns[1].textContent='Read the beginner guides';btns[1].href='#guides';btns[1].classList.add('button-ghost');}
 } if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
+/* Continuity v2: money pages use nav[aria-label=Primary] instead of .site-header. */
+(function(){function go(){
+  var MENU=[['Home','/'],['Beginner Gym App','/beginner-gym-app/'],['Guides','/#guides'],['Support','/support/'],['Privacy','/privacy/'],['Join Beta','https://testflight.apple.com/join/G5X8vWtJ']];
+  var path=window.location.pathname;
+  document.querySelectorAll('nav[aria-label="Primary"]').forEach(function(n){
+    var wrap=document.createElement('div');wrap.className='site-header';
+    wrap.innerHTML='<a class="brand" href="/" aria-label="NextReps home">NextReps</a><nav class="nav" aria-label="Main">'+MENU.map(function(m){return '<a href="'+m[1]+'"'+(m[1]===path?' aria-current="page"':'')+'>'+m[0]+'</a>';}).join('')+'</nav>';
+    n.replaceWith(wrap);
+  });
+} if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
