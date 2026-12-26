@@ -191,3 +191,26 @@ host.innerHTML=
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
+/* Fiesta exact homepage clone; SEO metadata/schema/FAQ below untouched. */
+(function(){
+if(location.pathname!=='/')return;
+function go(){
+if(document.querySelector('.fx'))return;
+document.body.classList.add('fx-home');
+var TF='https://testflight.apple.com/join/G5X8vWtJ';
+var d=document.createElement('div');d.className='fx';
+d.innerHTML='<div class="fx-wrap"><header class="fx-head"><a class="fx-logo" href="/" aria-label="NextReps home">N</a><button class="fx-burger" aria-label="Open menu" aria-expanded="false">\u2630</button><nav class="fx-nav" aria-label="Main"><a href="/">Home</a><a href="/beginner-gym-app/">Beginner Gym App</a><a href="/#guides">Guides</a><a href="/about/">About</a><a class="fx-join" href="'+TF+'">Join Beta</a></nav></header>'+
+'<section class="fx-hero"><div><h1>Your fitness journey starts here.</h1><p>NextReps is a beginner-friendly gym routine app that helps you know what to do, track your progress, and keep showing up.</p><a class="fx-btn" href="'+TF+'">Start with NextReps</a></div><img src="https://fleet-river-513.aifiesta.live/images/hero.webp" alt="NextReps app and beginner gym equipment"></section>'+
+'<section class="fx-sec" id="guides"><h2>Start with three simple steps</h2><div class="fx-steps"><div class="fx-step"><b>01</b><h3>Pick a beginner routine</h3><p>Choose a full-body, upper/lower, or push/pull/legs split that matches your schedule and confidence level.</p></div><div class="fx-step"><b>02</b><h3>Follow guided sets</h3><p>See exercises, reps, rest times, and simple substitutions without needing to plan every workout from scratch.</p></div><div class="fx-step"><b>03</b><h3>Track and adjust</h3><p>Log weights, note how each session felt, and let small weekly increases build momentum over time.</p></div></div></section></div>'+
+'<section class="fx-olive"><div class="fx-wrap"><img src="https://fleet-river-513.aifiesta.live/images/why-it-works.webp" alt="Beginner training with dumbbells"><div class="fx-olive-grid"><div><h2>Why it works</h2><p>Most beginners do not need a perfect program. They need a clear next workout, a way to remember what they lifted, and enough structure to come back next time. NextReps keeps the plan simple while still showing progress.</p></div><a class="fx-link" href="/beginner-gym-app/">See how the app works</a></div></div></section>'+
+'<div class="fx-wrap"><section class="fx-routine"><div><h2>Build a routine you can repeat</h2><p>Start with manageable sessions, learn the main movement patterns, and add weight only when the reps feel controlled. The goal is not to win the first week; it is to still be training in week twelve.</p></div><img src="https://fleet-river-513.aifiesta.live/images/routine.webp" alt="NextReps routine screen"></section>'+
+'<section class="fx-cta"><div><h2>Ready for your next workout?</h2><p>Join the beta or read a beginner guide before your first session.</p></div><div class="fx-btns"><a class="fx-btn" href="'+TF+'">Join Beta</a><a class="fx-btn-ghost" href="/first-gym-workout/">Browse guides</a></div></section></div>';
+document.body.insertBefore(d,document.body.firstChild);
+var b=d.querySelector('.fx-burger'),n=d.querySelector('.fx-nav');
+b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'\u2715':'\u2630';});
+var f=document.querySelector('footer');
+if(f){f.className='fx';f.innerHTML='<div class="fx-wrap fx-foot"><div><a class="fx-logo" href="/" aria-label="NextReps home">N</a><p>A calm gym log for beginners.</p></div><div><h3>Product</h3><a href="/beginner-gym-app/">Beginner Gym App</a><a href="/best-gym-apps-for-beginners/">Best Gym Apps</a><a href="/nextreps-vs-hevy/">NextReps vs Hevy</a><a href="/nextreps-vs-strong/">NextReps vs Strong</a><a href="'+TF+'">Join Beta</a></div><div><h3>Guides</h3><a href="/first-gym-workout/">Your first gym visit</a><a href="/what-weight-should-i-start-with/">What weight should I start with?</a><a href="/beginner-full-body/">Beginner full-body routine</a><a href="/stay-consistent/">What if I miss a week?</a><a href="/progressive-overload/">How to track progress</a></div><div><h3>Company</h3><a href="/about/">About</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></div></div>';}
+}
+function later(){setTimeout(go,0);setTimeout(go,700);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',later);else later();
+})();
