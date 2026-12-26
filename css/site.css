@@ -203,3 +203,5 @@ html body a.button-ghost,html body a.btn-ghost,html body .button-ghost,html body
 html body .nav a:last-child{background:var(--green)!important;color:#04150a!important}
 /* No floating email in header or hero. */
 .site-header a[href^="mailto:"],.hero a[href^="mailto:"],.page-hero a[href^="mailto:"]{display:none!important}
+html body a[class*="cta"],html body a[class*="button"],html body a[class*="btn"],html body .prose a[href*="testflight"],html body .page-hero-copy a[href*="testflight"],html body .hero-copy a[href*="testflight"]{background:var(--green)!important;color:#04150a!important}
+html body a[class*="ghost"]{background:transparent!important;color:#fff!important}
