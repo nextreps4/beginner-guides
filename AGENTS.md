@@ -5,7 +5,7 @@ Guidance for any agent or developer working in this repository. Read this before
 ## Project
 
 - This repo is the static website for **NextReps** at https://nextreps.app/ (GitHub Pages, custom domain). Plain HTML/CSS/JS, no build step.
-- NextReps is a calm iOS gym log **for beginners only** (and people returning after a break). Tagline: **“Log it. Lift it. Next rep.”**
+- NextReps is a calm iOS gym log **for beginners only** (and people returning after a break).
 - The app is in **beta on TestFlight**: https://testflight.apple.com/join/G5X8vWtJ — this is the primary CTA everywhere.
 - **Do not state or imply a launch date.** Do not invent pricing, features, testimonials, download counts or medical claims.
 - **Faceless brand:** no founder photos, no personal socials, no “about the maker” framing. Contact is support@nextreps.app. Official brand profiles are Instagram @nextreps.app and TikTok @nextreps.app.
@@ -26,8 +26,8 @@ Guidance for any agent or developer working in this repository. Read this before
 - Every page has **one** header, **one** footer, and **nothing after the footer** (no content, sections or stray markup after `</footer>`; scripts/styles belong in `<head>` or before `</body>`).
 - Same header menu, same order, on every page:
   **Home · Guides · About · Join Beta**
-  (`/`, `/guides/`, `/about/`, TestFlight link). Join Beta is the green pill CTA. No scattered extra options.
-- Same footer on every page: NextReps logo and name with “Log it. Lift it. Next Rep.” underneath, a Contact section with support@nextreps.app and social icons, and plain text link columns for beginner guides, other NextReps pages, Support, and Privacy.
+  (`/`, `/guides/`, `/about/`, TestFlight link). Join Beta is the green pill CTA. On mobile, these links are inside the accessible hamburger menu controlled by `js/navigation.js`. No scattered extra options.
+- Same footer on every page: NextReps logo and name, a Contact section with support@nextreps.app and social icons, and plain text link columns for beginner guides, other NextReps pages, Support, and Privacy.
 - Breadcrumbs on every page except the homepage, consistent format: `Home › Page name`.
 - No email address floating in the header or hero. Contact email belongs in page body (support/privacy) and the footer.
 - The standard header and footer are written directly into every page's HTML, with the four header menu items listed above. If you edit a page's header/footer HTML, update every page to match the standard above. Keep the shared analytics script `js/analytics.js` on every page.
