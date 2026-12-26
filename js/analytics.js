@@ -74,3 +74,11 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
     n.replaceWith(wrap);
   });
 } if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
+/* No email floating in header/hero; contact details stay in page body and footer. */
+(function(){function go(){
+  document.querySelectorAll('.site-header a[href^="mailto:"],.hero a[href^="mailto:"],.page-hero a[href^="mailto:"]').forEach(function(a){a.remove();});
+  if(window.location.pathname==='/support/'){
+    var lead=document.querySelector('.page-hero-copy .lead,.page-hero-copy .lede');
+    if(lead)lead.textContent='Help with NextReps, the iOS beta, Premium, your account or your data. Please include your iPhone model, iOS version and what happened, but never send your password.';
+  }
+} if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
