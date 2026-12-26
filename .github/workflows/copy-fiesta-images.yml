@@ -11,13 +11,20 @@ jobs:
       - name: Download reference images
         run: |
           mkdir -p images
-          for f in nextreps-logo.webp homepage-hero-user.webp lock-screen-live-activity.webp app-home-screen.webp nextreps-live-session-capture.webp nextreps-lock-screen-live-session.webp nextreps-history-capture.webp nextreps-recap-capture.webp nextreps-routines-capture.webp; do
-            curl -fL -A "Mozilla/5.0" -e "https://fleet-river-513.aifiesta.live/" "https://fleet-river-513.aifiesta.live/images/$f" -o "images/$f"
-            file "images/$f"
-          done
-          cp images/homepage-hero-user.webp images/homepage-hero-black.webp
-          cp images/nextreps-live-session-capture.webp images/nextreps-live-workout-capture.webp
-          cp images/nextreps-lock-screen-live-session.webp images/nextreps-lock-screen-capture.webp
+          base=https://fleet-river-513.aifiesta.live
+          curl -sL -A "Mozilla/5.0" "$base/" -o /tmp/home.html || true
+          grep -Eo 'src="[^"]+\.js"' /tmp/home.html | sed 's/src="//;s/"//' > /tmp/scripts.txt || true
+          cat /tmp/home.html > /tmp/all.txt
+          while read -r s; do case "$s" in http*) url="$s";; /*) url="$base$s";; *) url="$base/$s";; esac; curl -sL -A "Mozilla/5.0" "$url" >> /tmp/all.txt || true; done < /tmp/scripts.txt
+          grep -Eo 'images/[A-Za-z0-9._-]+\.(webp|png|jpg|jpeg|svg)' /tmp/all.txt | sort -u > /tmp/imgs.txt || true
+          echo found; cat /tmp/imgs.txt
+          for f in nextreps-logo.webp homepage-hero-user.webp lock-screen-live-activity.webp app-home-screen.webp nextreps-live-session-capture.webp nextreps-lock-screen-live-session.webp nextreps-history-capture.webp nextreps-recap-capture.webp nextreps-routines-capture.webp; do echo "images/$f" >> /tmp/imgs.txt; done
+          sort -u /tmp/imgs.txt -o /tmp/imgs.txt
+          while read -r p; do f=$(basename "$p"); curl -fL -A "Mozilla/5.0" -e "$base/" "$base/$p" -o "images/$f" && file "images/$f" || echo "skip $p"; done < /tmp/imgs.txt
+          cp -f images/homepage-hero-user.webp images/homepage-hero-black.webp || true
+          cp -f images/nextreps-live-session-capture.webp images/nextreps-live-workout-capture.webp || true
+          cp -f images/nextreps-lock-screen-live-session.webp images/nextreps-lock-screen-capture.webp || true
+          ls -la images
       - name: Commit images
         run: |
           git config user.name "github-actions[bot]"
