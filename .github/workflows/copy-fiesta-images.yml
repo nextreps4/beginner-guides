@@ -11,10 +11,11 @@ jobs:
       - name: Download reference images
         run: |
           mkdir -p images
-          for f in nextreps-logo.webp homepage-hero-black.webp lock-screen-live-activity.webp app-home-screen.webp nextreps-live-workout-capture.webp nextreps-lock-screen-capture.webp nextreps-history-capture.webp nextreps-recap-capture.webp nextreps-routines-capture.webp; do
-            curl -fL "https://fleet-river-513.aifiesta.live/images/$f" -o "images/$f"
+          for f in nextreps-logo.webp homepage-hero-user.webp lock-screen-live-activity.webp app-home-screen.webp nextreps-live-workout-capture.webp nextreps-lock-screen-capture.webp nextreps-history-capture.webp nextreps-recap-capture.webp nextreps-routines-capture.webp; do
+            curl -fL -A "Mozilla/5.0" -e "https://fleet-river-513.aifiesta.live/" "https://fleet-river-513.aifiesta.live/images/$f" -o "images/$f"
             file "images/$f"
           done
+          cp images/homepage-hero-user.webp images/homepage-hero-black.webp
       - name: Commit images
         run: |
           git config user.name "github-actions[bot]"
