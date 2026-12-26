@@ -404,3 +404,25 @@ body.fx-home header.hero,body.fx-home main>section#guides{display:none!important
 body.fx-home main{width:min(600px,92vw);margin:0 auto}
 body.fx-home article.prose{padding:48px 0}
 @media(max-width:640px){.fx-nav{display:none;position:absolute;top:52px;left:0;right:0;background:#1b2214;border:1px solid #3a4430;border-radius:12px;padding:14px;flex-direction:column;align-items:stretch;gap:4px;z-index:60}.fx-nav.open{display:flex}.fx-nav a{font-size:14px;padding:10px 8px}.fx-join{text-align:center}.fx-burger{display:block}.fx-hero{grid-template-columns:1fr;padding:28px 0 48px}.fx-hero h1{font-size:38px}.fx-steps{grid-template-columns:1fr}.fx-olive-grid,.fx-routine{grid-template-columns:1fr}.fx-olive .fx-link{text-align:left}.fx-cta{flex-direction:column;align-items:flex-start}.fx-foot{grid-template-columns:1fr 1fr}}
+/* Fiesta design, all routes */
+body.fx-route{background:#141a10!important}
+body.fx-route .site-header{display:none!important}
+body.fx-route header.page-hero,body.fx-route main,body.fx-route article{width:min(600px,92vw);margin:0 auto}
+body.fx-route .page-hero{padding:42px 0 28px!important;display:block!important}
+body.fx-route .page-hero h1{font-size:34px!important;line-height:1.08;letter-spacing:-.03em}
+body.fx-route .page-hero p,body.fx-route main p,body.fx-route article p,body.fx-route li{font-size:13px;line-height:1.65;color:#c3ccb4}
+body.fx-route h2{font-size:20px!important;letter-spacing:-.02em;margin-top:44px}
+body.fx-route h3{font-size:14px!important}
+body.fx-route a{color:#a8f03c}
+body.fx-route .hero-media{display:none!important}
+body.fx-route .card,body.fx-route details,body.fx-route .faq details{background:transparent!important;border:0!important;border-top:1px solid #3a4430!important;border-radius:0!important;padding:16px 0!important;box-shadow:none!important}
+body.fx-route table{font-size:12px}
+body.fx-route .btn,body.fx-route .button{background:#a8f03c!important;color:#141a10!important;border-radius:999px;font-size:12px;padding:10px 18px}
+.fx-related{border-top:1px solid #3a4430;padding:36px 0 56px;width:min(600px,92vw);margin:0 auto}
+.fx-related h2{font-size:20px;margin:0 0 18px}
+.fx-related a{display:block;font-size:13px;padding:8px 0;border-top:1px solid #2c3524;color:#dfe6d2;text-decoration:none}
+.fx-extra{padding:64px 0}
+.fx-extra img{display:block;width:252px;max-width:80%;margin:0 auto 36px}
+.fx-extra h2{font-size:20px;text-align:center}
+.fx-extra p{font-size:12px;line-height:1.6;color:#b6c0a6;text-align:center;max-width:46ch;margin:0 auto}
+@media(max-width:640px){body.fx-route .page-hero h1{font-size:30px!important}}
