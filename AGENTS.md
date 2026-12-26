@@ -61,4 +61,4 @@ This section supersedes the earlier "no about the maker framing" line above.
 - Still **faceless**: no founder photo, no personal social accounts, no personal-brand framing. Only NextReps brand profiles (Instagram @nextreps.app, TikTok @nextreps.app, YouTube @nextrepsapp) in links and Organization `sameAs` schema.
 - The about page carries Person (Ashish Gupta) + Organization schema, app screenshots and the TestFlight CTA. Keep it in `sitemap.xml` and `llms.txt`, and keep the sitewide About menu/footer link added by `js/analytics.js`.
 - Homepage stays app-first: TestFlight is the primary CTA, screenshots stay prominent, and the maker note links to `/about/`.
-- Current TestFlight link used on the site: https://testflight.apple.com/join/nM5j8zHk
+- Current TestFlight link used on the site: https://testflight.apple.com/join/G5X8vWtJ
