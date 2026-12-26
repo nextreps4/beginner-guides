@@ -283,3 +283,29 @@ main .related,main .next-steps,main .article,.wrap .related,.wrap .next-steps{wi
 .topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem 1.5rem;flex-wrap:wrap}
 @media (max-width:1023px){.guide-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.guide-list{grid-template-columns:minmax(0,1fr)}}
+/* Fiesta design layer (fleet-river-513): visuals/layout only.
+   URLs, titles, H1s, schema, FAQ, internal links and copy unchanged.
+   Brand tokens stay per AGENTS.md (near-black, #00e065, Figtree). */
+:root{--max:75rem;--radius:20px}
+.site-header{border-bottom:1px solid var(--line);padding-bottom:1rem}
+.nav{gap:.15rem}
+.nav a{border:0;background:none;padding:.55rem .7rem}
+.nav a:hover{background:none;color:#fff}
+.nav a:last-child{background:none;color:var(--muted);font-weight:650}
+.nav a[href*="testflight.apple.com/join/G5X8vWtJ"]{background:var(--green);color:var(--green-ink);font-weight:800;padding:.65rem 1.2rem;white-space:nowrap}
+.nav a[href*="testflight.apple.com/join/G5X8vWtJ"]:hover{background:#2bf07d;color:var(--green-ink)}
+.hero{padding-bottom:5.5rem}
+.hero-copy{max-width:40rem}
+.hero-media img{width:min(370px,88vw);border-radius:40px}
+.btn,.button{border-radius:999px;min-height:50px}
+main>section,body>main>section{padding-top:4.5rem;padding-bottom:4.5rem}
+.card,.guide-card,.feature-card,.step{border-radius:var(--radius);transition:transform .18s ease,border-color .18s ease}
+.card:hover,.guide-card:hover,.feature-card:hover{transform:translateY(-3px);border-color:rgba(0,224,101,.45)}
+table{display:block;overflow-x:auto;border-radius:var(--radius)}
+body .site-footer{padding-top:3.5rem}
+body .site-footer .footer-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem;margin-top:2.2rem}
+body .site-footer .footer-nav h3{font-size:.85rem;text-transform:uppercase;letter-spacing:.12em;margin:0 0 .9rem}
+body .site-footer .footer-nav a{display:block;padding:.3rem 0;color:var(--muted)}
+body .site-footer .footer-nav a:hover{color:var(--green)}
+@media(max-width:900px){body .site-footer .footer-nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.site-header{gap:.5rem}.brand{font-size:1.2rem}.nav{width:100%;gap:.1rem}.nav a{font-size:.92rem;padding:.5rem .55rem}.nav a[href*="testflight"]{padding:.6rem 1rem}.hero{padding-bottom:3.5rem}main>section{padding-top:3rem;padding-bottom:3rem}body .site-footer .footer-nav{grid-template-columns:minmax(0,1fr);gap:1.6rem}.btn,.button{width:100%;justify-content:center}}
