@@ -75,6 +75,23 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
   });
 } if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
 /* No email floating in header/hero; contact details stay in page body and footer. */
+/* Fiesta footer/nav (runs first, applies last): specific TestFlight + guide links. */
+(function(){
+function go(){
+var TF='https://testflight.apple.com/join/G5X8vWtJ';
+document.querySelectorAll('a[href*="testflight.apple.com"]').forEach(function(a){a.href=TF;});
+document.querySelectorAll('a[href="/guides"],a[href="/guides/"]').forEach(function(a){a.href='/#guides';});
+var nav=document.querySelector('.site-header .nav,header nav,nav');
+if(nav){var about=nav.querySelector('a[href="/about/"]');var beta=nav.querySelector('a[href*="testflight.apple.com"]');if(about&&beta)nav.insertBefore(about,beta);}
+var footer=document.querySelector('footer');if(!footer)return;
+footer.querySelectorAll('p a[href="/about/"]').forEach(function(a){a.remove();});
+var host=footer.querySelector('.footer-nav');
+if(!host){host=document.createElement('nav');host.className='footer-nav';host.setAttribute('aria-label','Footer');(footer.querySelector('.inner')||footer).appendChild(host);}
+host.innerHTML='<div><h3>Product</h3><a href="/beginner-gym-app/">Beginner Gym App</a><a href="/best-gym-apps-for-beginners/">Best Gym Apps for Beginners</a><a href="/nextreps-vs-hevy/">NextReps vs Hevy</a><a href="/nextreps-vs-strong/">NextReps vs Strong</a><a href="'+TF+'">Join Beta on TestFlight</a></div><div><h3>Guides</h3><a href="/#guides">All Beginner Guides</a><a href="/first-gym-workout/">Your First Gym Workout</a><a href="/beginner-full-body/">Beginner Full-Body Routine</a><a href="/gym-anxiety/">Gym Anxiety Guide</a><a href="/what-weight-should-i-start-with/">What Weight to Start With</a><a href="/stay-consistent/">Stay Consistent at the Gym</a><a href="/start-going-to-gym/">Start Going to the Gym</a></div><div><h3>Company</h3><a href="/about/">About</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></div>';
+}
+function later(){setTimeout(go,0);setTimeout(go,600);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',later);else later();
+})();
 (function(){function go(){
   document.querySelectorAll('.site-header a[href^="mailto:"],.hero a[href^="mailto:"],.page-hero a[href^="mailto:"]').forEach(function(a){a.remove();});
   if(window.location.pathname==='/support/'){
