@@ -8,7 +8,7 @@ Guidance for any agent or developer working in this repository. Read this before
 - NextReps is a calm iOS gym log **for beginners only** (and people returning after a break). Tagline: **“Log it. Lift it. Next rep.”**
 - The app is in **beta on TestFlight**: https://testflight.apple.com/join/G5X8vWtJ — this is the primary CTA everywhere.
 - **Do not state or imply a launch date.** Do not invent pricing, features, testimonials, download counts or medical claims.
-- **Faceless brand:** no founder photos, no personal socials, no “about the maker” framing. Contact is support@nextreps.app and Instagram @nextrepss only.
+- **Faceless brand:** no founder photos, no personal socials, no “about the maker” framing. Contact is support@nextreps.app. Official brand profiles are Instagram @nextreps.app, TikTok @nextreps.app, and YouTube @nextrepsapp.
 - Support page: /support/ · Privacy page: /privacy/ (NextReps was previously presented as ForgeTrainer — do not link to old ForgeTrainer URLs; point privacy links to /privacy/).
 
 ## Design — match the app exactly
@@ -26,7 +26,7 @@ Guidance for any agent or developer working in this repository. Read this before
 - Every page has **one** header, **one** footer, and **nothing after the footer** (no content, sections or stray markup after `</footer>`; scripts/styles belong in `<head>` or before `</body>`).
 - Same header menu, same order, on every page:
   **Home · Guides · About · Join Beta**
-  (`/`, `/#guides`, `/about/`, TestFlight link). Join Beta is the green pill CTA. No scattered extra options.
+  (`/`, `/guides/`, `/about/`, TestFlight link). Join Beta is the green pill CTA. No scattered extra options.
 - Same footer on every page: NextReps logo and name with “Log it. Lift it. Next Rep.” underneath, a Contact section with support@nextreps.app and social icons, and plain text link columns for beginner guides, other NextReps pages, Support, and Privacy.
 - Breadcrumbs on every page except the homepage, consistent format: `Home › Page name`.
 - No email address floating in the header or hero. Contact email belongs in page body (support/privacy) and the footer.
