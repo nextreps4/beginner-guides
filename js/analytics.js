@@ -214,3 +214,4 @@ if(f){f.className='fx';f.innerHTML='<div class="fx-wrap fx-foot"><div><a class="
 function later(){setTimeout(go,0);setTimeout(go,700);}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',later);else later();
 })();
+(function(){if(location.pathname!=='/')return;function c(){var f=document.querySelector('footer');if(f){var n=f.querySelector('.footer-nav');if(n)n.remove();}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(c,1200);});else setTimeout(c,1200);})();
