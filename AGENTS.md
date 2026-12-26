@@ -30,7 +30,7 @@ Guidance for any agent or developer working in this repository. Read this before
 - Same footer on every page: NextReps wordmark, “Log it. Lift it. Next rep. A calm gym log for beginners.”, the same menu, support@nextreps.app and Instagram @nextrepss.
 - Breadcrumbs on every page except the homepage, consistent format: `Home › Page name`.
 - No email address floating in the header or hero. Contact email belongs in page body (support/privacy) and the footer.
-- Continuity is currently enforced by the shared script in `js/analytics.js` (loaded by all pages) because older pages have differing header markup. If you edit a page's header/footer HTML, match the standard above; do not remove the shared script from any page.
+- The standard header and footer are written directly into every page's HTML, with About included before Join Beta. If you edit a page's header/footer HTML, update every page to match the standard above. Keep the shared analytics script `js/analytics.js` on every page.
 
 ## SEO — preserve, do not break
 
@@ -59,6 +59,6 @@ This section supersedes the earlier "no about the maker framing" line above.
 
 - `/about/` is the founder page for **Ashish Gupta**. Approved story: trained for about four months, stopped (no clear direction, no easy schedule to follow, tried many workout apps), then restarted as a beginner. He works full-time as a developer and builds NextReps alongside his job.
 - Still **faceless**: no founder photo, no personal social accounts, no personal-brand framing. Only NextReps brand profiles (Instagram @nextreps.app, TikTok @nextreps.app, YouTube @nextrepsapp) in links and Organization `sameAs` schema.
-- The about page carries Person (Ashish Gupta) + Organization schema, app screenshots and the TestFlight CTA. Keep it in `sitemap.xml` and `llms.txt`, and keep the sitewide About menu/footer link added by `js/analytics.js`.
+- The about page carries Person (Ashish Gupta) + Organization schema, app screenshots and the TestFlight CTA. Keep it in `sitemap.xml` and `llms.txt`, and keep the sitewide About menu/footer link.
 - Homepage stays app-first: TestFlight is the primary CTA, screenshots stay prominent, and the maker note links to `/about/`.
 - Current TestFlight link used on the site: https://testflight.apple.com/join/G5X8vWtJ

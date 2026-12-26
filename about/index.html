@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
@@ -18,7 +18,7 @@
 <meta name="twitter:description" content="A full-time developer building a beginner-only gym app after stopping, then restarting. Now in TestFlight beta.">
 <meta name="twitter:image" content="https://nextreps.app/assets/og-nextreps.png">
 <link rel="icon" href="/assets/nextreps-logo.svg">
-<link rel="stylesheet" href="/css/site.css?v=20261226-fiesta7">
+<link rel="stylesheet" href="/css/site.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -80,17 +80,26 @@
   ]
 }
 </script>
-<script src="/js/analytics.js?v=20261226-fiesta9" defer></script>
+
+<meta name="theme-color" content="#070908">
+  <script src="/js/analytics-config.js"></script>
+  <script src="/js/analytics.js" defer></script>
 </head>
 <body>
-<header><nav aria-label="Main"><a href="/">NextReps</a> <a href="/beginner-gym-app/">Beginner Gym App</a> <a href="/about/" aria-current="page">About</a></nav></header>
-<main class="wrap">
-  <p class="eyebrow">About NextReps</p>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="NextReps home"><img src="/assets/nextreps-logo.svg" alt="" width="36" height="36"><span>NextReps</span></a>
+    <nav class="nav" aria-label="Main"><a href="/">Home</a><a href="/beginner-gym-app/">Beginner Gym App</a><a href="/#guides">Guides</a><a href="/about/" aria-current="page">About</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="https://testflight.apple.com/join/G5X8vWtJ" class="nav-beta">Join Beta</a></nav>
+  </div>
+</header>
+<main id="main-content" tabindex="-1"><div class="container"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><span aria-current="page">About</span></nav>
+  <section class="hero hero-text"><div class="hero-copy"><p class="eyebrow">About NextReps</p>
   <h1>Hi, I&rsquo;m Ashish. I stopped going to the gym &mdash; then I restarted as a beginner.</h1>
   <p class="lede">I&rsquo;m Ashish Gupta. I work full-time as a developer and build NextReps alongside my job. This is not a fitness-influencer story, and there is no coach persona here: NextReps is a faceless, beginner-only app made by someone who knows exactly how easy it is to drift away from the gym.</p>
-  <p><a class="btn btn--primary" href="https://testflight.apple.com/join/G5X8vWtJ" rel="noopener">Join the TestFlight beta</a> <a class="btn" href="/beginner-gym-app/">See the beginner gym app</a></p>
+  <p class="cta-row"><a class="btn btn--primary" href="https://testflight.apple.com/join/G5X8vWtJ" rel="noopener">Join the TestFlight beta</a> <a class="button button-ghost" href="/beginner-gym-app/">See the beginner gym app</a></p>
 
-  <h2>Four months, then I stopped</h2>
+  </div></section><article class="prose"><h2>Four months, then I stopped</h2>
   <p>I went to the gym for about four months. Then I stopped. It was not one dramatic moment &mdash; I had no clear direction, no schedule that felt easy to follow, and every session started with the same quiet question: <em>what am I actually supposed to do today?</em></p>
   <p>I tried many workout apps. Most assumed I already knew the exercises, the terminology and how to build my own programme. The ones with schedules often felt rigid, complicated or built for people far more experienced than me. Instead of making the next session clearer, they gave me more decisions to make &mdash; so eventually I made none, and stopped going.</p>
 
@@ -101,17 +110,17 @@
     <li>What weight and how many reps should I try?</li>
     <li>What comes next, so I do not have to plan it from scratch?</li>
   </ul>
-  <p>That restart is the whole reason NextReps exists. If you are <a href="/gym-for-beginners/">new to the gym</a>, <a href="/first-week-at-the-gym/">in your first week</a>, or coming back after a break, you are exactly who it is built for.</p>
+  <p>That restart is the whole reason NextReps exists. If you are <a href="/start-going-to-gym/">new to the gym</a>, <a href="/first-gym-workout/">in your first week</a>, or coming back after a break, you are exactly who it is built for.</p>
 
   <h2>Beginner-only, on purpose</h2>
   <p>NextReps is deliberately beginner-only. It will not try to be everything for every lifter. The aim is a simple, guided session: clear exercises, sensible starting points, an easy log of what you did, and a clear next step when you come back. If you outgrow it one day, that is a good problem to have.</p>
   <p>It is also deliberately faceless. You will not find my photo, personal social accounts or a personal brand to follow here. The brand profiles &mdash; <a href="https://www.instagram.com/nextreps.app" rel="noopener">Instagram</a>, <a href="https://www.tiktok.com/@nextreps.app" rel="noopener">TikTok</a> and <a href="https://www.youtube.com/@nextrepsapp" rel="noopener">YouTube</a> &mdash; are about the app and beginner training, not about me. The story on this page is here so you know a real person is accountable for what you install.</p>
 
   <h2>What NextReps looks like</h2>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;align-items:start">
-    <figure style="margin:0"><img src="/assets/screenshot-home.jpg" alt="NextReps home screen showing a beginner exactly what to do in the next gym session" loading="lazy" style="width:100%;height:auto;border-radius:1rem"><figcaption>Home: what to do next, without planning it yourself.</figcaption></figure>
-    <figure style="margin:0"><img src="/assets/screenshot-live-session.jpg" alt="NextReps live session screen guiding a beginner through exercises, sets and reps" loading="lazy" style="width:100%;height:auto;border-radius:1rem"><figcaption>Guided sessions with clear sets and reps.</figcaption></figure>
-    <figure style="margin:0"><img src="/assets/screenshot-progress.jpg" alt="NextReps progress screen showing a beginner their logged gym sessions" loading="lazy" style="width:100%;height:auto;border-radius:1rem"><figcaption>Progress you can see, without the noise.</figcaption></figure>
+  <div class="screenshots screenshots-three">
+    <figure><img src="/assets/screenshot-home.jpg" alt="NextReps home screen showing a beginner exactly what to do in the next gym session" loading="lazy" width="1206" height="2622"><figcaption>Home: what to do next, without planning it yourself.</figcaption></figure>
+    <figure><img src="/assets/screenshot-live-session.jpg" alt="NextReps live session screen guiding a beginner through exercises, sets and reps" loading="lazy" width="1206" height="2622"><figcaption>Guided sessions with clear sets and reps.</figcaption></figure>
+    <figure><img src="/assets/screenshot-progress.jpg" alt="NextReps progress screen showing a beginner their logged gym sessions" loading="lazy" width="1206" height="2622"><figcaption>Progress you can see, without the noise.</figcaption></figure>
   </div>
 
   <h2>Built alongside a full-time job</h2>
@@ -120,8 +129,47 @@
   <p><a class="btn btn--primary" href="https://testflight.apple.com/join/G5X8vWtJ" rel="noopener">Try NextReps on TestFlight</a></p>
 
   <h2>Start with the guides</h2>
-  <p>Not ready for an app yet? Start free: read the <a href="/gym-for-beginners/">gym for beginners guide</a>, plan your <a href="/first-week-at-the-gym/">first week at the gym</a>, or see how the <a href="/beginner-gym-app/">beginner gym app</a> works. Questions or feedback: <a href="mailto:support@nextreps.app">support@nextreps.app</a>.</p>
-</main>
-<footer><p>&copy; NextReps &middot; <a href="/about/">About</a> &middot; <a href="/beginner-gym-app/">Beginner Gym App</a> &middot; <a href="/support/">Support</a> &middot; <a href="/privacy/">Privacy</a></p></footer>
+  <p>Not ready for an app yet? Start free: read the <a href="/start-going-to-gym/">gym for beginners guide</a>, plan your <a href="/first-gym-workout/">first week at the gym</a>, or see how the <a href="/beginner-gym-app/">beginner gym app</a> works. Questions or feedback: <a href="mailto:support@nextreps.app">support@nextreps.app</a>.</p>
+</article></div></main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <p class="footer-brand">NextReps</p>
+        <p class="footer-tag">Log it. Lift it. Next rep. A calm gym log for beginners.</p>
+      </div>
+      <div class="footer-contact">
+        <a href="mailto:support@nextreps.app">support@nextreps.app</a>
+        <a href="https://www.instagram.com/nextrepss/">Instagram @nextrepss</a>
+      </div>
+    </div>
+    <nav class="footer-nav" aria-label="Footer"><a href="/">Home</a><a href="/beginner-gym-app/">Beginner Gym App</a><a href="/#guides">Guides</a><a href="/about/" aria-current="page">About</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="https://testflight.apple.com/join/G5X8vWtJ" class="nav-beta">Join Beta</a></nav>
+    <nav class="footer-more" aria-label="More beginner resources">
+      <div>
+        <h2>Beginner guides</h2>
+        <ul>
+          <li><a href="/start-going-to-gym/">Start going to the gym</a></li>
+          <li><a href="/first-gym-workout/">Your first gym workout</a></li>
+          <li><a href="/beginner-full-body/">Beginner full-body routine</a></li>
+          <li><a href="/gym-anxiety/">Gym anxiety guide</a></li>
+          <li><a href="/what-weight-should-i-start-with/">What weight to start with</a></li>
+          <li><a href="/progressive-overload/">Progressive overload</a></li>
+          <li><a href="/stay-consistent/">Stay consistent at the gym</a></li>
+          <li><a href="/restart-gym-after-break/">Restarting after a break</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>More about NextReps</h2>
+        <ul>
+          <li><a href="/gym-anxiety-app/">Gym anxiety app</a></li>
+          <li><a href="/simple-gym-log/">Simple gym log</a></li>
+          <li><a href="/best-gym-apps-for-beginners/">Best gym apps for beginners</a></li>
+          <li><a href="/nextreps-vs-hevy/">NextReps vs Hevy</a></li>
+          <li><a href="/nextreps-vs-strong/">NextReps vs Strong</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>
