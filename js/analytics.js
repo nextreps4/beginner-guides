@@ -106,3 +106,4 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
     if(img.complete)fix();else img.addEventListener('error',fix);
   });
 } if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
+(function(){function go(){document.querySelectorAll('footer').forEach(function(f){var n=f.previousSibling;while(n&&n.nodeType===3){var p=n.previousSibling;if(/^[\s>]+$/.test(n.textContent))n.remove();n=p;}});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
