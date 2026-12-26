@@ -235,7 +235,7 @@ tbody tr:last-child > * { border-bottom: 0; }
 .footer-more h2 { font-size: 1rem; letter-spacing: 0; margin-bottom: .5rem; }
 .footer-more ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); }
 
-@media (max-width: 1120px) {
+@media (max-width: 599px) {
   .header-inner { flex-direction: column; align-items: stretch; }
   .header-inner .brand { align-self: flex-start; }
   .nav { width: 100%; gap: .15rem .25rem; }
@@ -279,8 +279,9 @@ tbody tr:last-child > * { border-bottom: 0; }
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: .25rem;
   }
+  .nav { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.5fr); }
   .nav a, .footer-nav a { padding: .4rem .25rem; font-size: .9rem; }
-  .nav a:nth-child(2), .footer-nav a:nth-child(2) { grid-column: span 2; }
+  .footer-nav a:nth-child(2) { grid-column: span 2; }
   .nav a.nav-beta, .footer-nav a.nav-beta { padding-inline: .25rem; }
   .button, .btn { display: flex; width: 100%; padding-inline: 1rem; }
   .cta-row { flex-direction: column; align-items: stretch; }
@@ -295,14 +296,14 @@ tbody tr:last-child > * { border-bottom: 0; }
 
 @media (max-width: 360px) {
   .nav a, .footer-nav a { font-size: .85rem; padding-inline: .1rem; }
-  .nav, .footer-nav { grid-template-columns: repeat(20, minmax(0, 1fr)); gap: .25rem 0; }
-  .nav a:nth-child(1), .footer-nav a:nth-child(1),
-  .nav a:nth-child(3), .footer-nav a:nth-child(3),
-  .nav a:nth-child(5), .footer-nav a:nth-child(5),
-  .nav a:nth-child(6), .footer-nav a:nth-child(6) { grid-column: span 5; }
-  .nav a:nth-child(2), .footer-nav a:nth-child(2) { grid-column: span 10; }
-  .nav a:nth-child(4), .footer-nav a:nth-child(4) { grid-column: span 4; }
-  .nav a:nth-child(7), .footer-nav a:nth-child(7) { grid-column: span 6; }
+  .footer-nav { grid-template-columns: repeat(20, minmax(0, 1fr)); gap: .25rem 0; }
+  .footer-nav a:nth-child(1),
+  .footer-nav a:nth-child(3),
+  .footer-nav a:nth-child(5),
+  .footer-nav a:nth-child(6) { grid-column: span 5; }
+  .footer-nav a:nth-child(2) { grid-column: span 10; }
+  .footer-nav a:nth-child(4) { grid-column: span 4; }
+  .footer-nav a:nth-child(7) { grid-column: span 6; }
   .footer-more { grid-template-columns: minmax(0, 1fr); }
   .card, .soft-cta, .creator-note, .guide-list a { padding: 1rem; }
 }

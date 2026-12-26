@@ -24,13 +24,13 @@ Guidance for any agent or developer working in this repository. Read this before
 ## Header, nav, footer, breadcrumbs — continuity
 
 - Every page has **one** header, **one** footer, and **nothing after the footer** (no content, sections or stray markup after `</footer>`; scripts/styles belong in `<head>` or before `</body>`).
-- Same menu, same order, on every page:
-  **Home · Beginner Gym App · Guides · Support · Privacy · Join Beta**
-  (`/`, `/beginner-gym-app/`, `/#guides`, `/support/`, `/privacy/`, TestFlight link). Join Beta is the green pill CTA. No scattered extra options.
-- Same footer on every page: NextReps wordmark, “Log it. Lift it. Next rep. A calm gym log for beginners.”, the same menu, support@nextreps.app and Instagram @nextrepss.
+- Same header menu, same order, on every page:
+  **Home · Guides · About · Join Beta**
+  (`/`, `/#guides`, `/about/`, TestFlight link). Join Beta is the green pill CTA. No scattered extra options.
+- Same footer on every page: NextReps wordmark, “Log it. Lift it. Next rep. A calm gym log for beginners.”, the full footer menu (Home, Beginner Gym App, Guides, About, Support, Privacy, Join Beta), support@nextreps.app and Instagram @nextrepss.
 - Breadcrumbs on every page except the homepage, consistent format: `Home › Page name`.
 - No email address floating in the header or hero. Contact email belongs in page body (support/privacy) and the footer.
-- The standard header and footer are written directly into every page's HTML, with About included before Join Beta. If you edit a page's header/footer HTML, update every page to match the standard above. Keep the shared analytics script `js/analytics.js` on every page.
+- The standard header and footer are written directly into every page's HTML, with the four header menu items listed above. If you edit a page's header/footer HTML, update every page to match the standard above. Keep the shared analytics script `js/analytics.js` on every page.
 
 ## SEO — preserve, do not break
 
