@@ -1,0 +1,24 @@
+name: Copy Fiesta images
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download reference images
+        run: |
+          mkdir -p images
+          for f in nextreps-logo.webp homepage-hero-black.webp lock-screen-live-activity.webp app-home-screen.webp nextreps-live-workout-capture.webp nextreps-lock-screen-capture.webp nextreps-history-capture.webp nextreps-recap-capture.webp nextreps-routines-capture.webp; do
+            curl -fL "https://fleet-river-513.aifiesta.live/images/$f" -o "images/$f"
+            file "images/$f"
+          done
+      - name: Commit images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add images
+          git diff --cached --quiet || git commit -m "Copy Fiesta images into repo"
+          git push
