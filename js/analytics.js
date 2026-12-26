@@ -56,3 +56,11 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
     });
   });
 })();
+/* Homepage hero: clear TestFlight CTA + app tagline. */
+(function(){function go(){
+  if(window.location.pathname!=='/')return;
+  var tag=document.querySelector('.brand-hero'); if(tag)tag.textContent='Log it. Lift it. Next rep.';
+  var btns=document.querySelectorAll('.hero-copy a.button,.hero-copy a.btn');
+  if(btns[0]){btns[0].textContent='Join the beta on TestFlight';btns[0].href='https://testflight.apple.com/join/G5X8vWtJ';}
+  if(btns[1]){btns[1].textContent='Read the beginner guides';btns[1].href='#guides';btns[1].classList.add('button-ghost');}
+} if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
