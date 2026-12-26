@@ -27,7 +27,7 @@ Guidance for any agent or developer working in this repository. Read this before
 - Same header menu, same order, on every page:
   **Home · Guides · About · Join Beta**
   (`/`, `/#guides`, `/about/`, TestFlight link). Join Beta is the green pill CTA. No scattered extra options.
-- Same footer on every page: NextReps wordmark, “Log it. Lift it. Next rep. A calm gym log for beginners.”, the full footer menu (Home, Beginner Gym App, Guides, About, Support, Privacy, Join Beta), support@nextreps.app and Instagram @nextrepss.
+- Same footer on every page: NextReps logo and name with “Log it. Lift it. Next Rep.” underneath, a Contact section with support@nextreps.app and social icons, and plain text link columns for beginner guides, other NextReps pages, Support, and Privacy.
 - Breadcrumbs on every page except the homepage, consistent format: `Home › Page name`.
 - No email address floating in the header or hero. Contact email belongs in page body (support/privacy) and the footer.
 - The standard header and footer are written directly into every page's HTML, with the four header menu items listed above. If you edit a page's header/footer HTML, update every page to match the standard above. Keep the shared analytics script `js/analytics.js` on every page.
