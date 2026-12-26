@@ -356,3 +356,9 @@ html body .hero-media img{width:auto!important;max-width:78%;height:min(500px,58
 html body .guide-list a{background:transparent!important;border:0!important;border-top:1px solid #39422f!important;border-radius:0!important;padding:1.1rem 0 0!important;box-shadow:none!important;min-height:0!important}
 html body .cta-row{display:flex!important;flex-wrap:wrap;gap:.7rem;align-items:center}
 html body .cta-row .btn{width:auto!important;flex:0 0 auto}
+html body .cta-row{gap:.5rem}
+html body .cta-row .btn{padding:.65rem 1rem;font-size:.82rem;white-space:nowrap}
+html body .guide-list .num{background:transparent!important;color:var(--lime)!important;padding:0!important}
+
+
+
