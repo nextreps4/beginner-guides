@@ -196,3 +196,10 @@ html body .nav a:last-child{background:var(--green);color:var(--green-ink)!impor
 html body .prose h2,html body .prose h3,html body .article h2{color:#fff!important}
 html body .prose a,html body .page-hero-copy a{color:var(--green)!important}
 html body .crumbs a{color:var(--muted)!important}
+/* Buttons: near-black text on bright green, everywhere. */
+html body a.button,html body a.btn,html body .button,html body .btn,html body button.button,html body input[type=submit]{background:var(--green)!important;color:#04150a!important;border-color:var(--green)!important}
+html body a.button:hover,html body a.btn:hover,html body .button:hover,html body .btn:hover{background:#2bf07d!important;color:#04150a!important}
+html body a.button-ghost,html body a.btn-ghost,html body .button-ghost,html body .btn-ghost,html body a.button.secondary,html body a.btn.secondary{background:transparent!important;color:#fff!important;border-color:var(--line-strong)!important;box-shadow:none!important}
+html body .nav a:last-child{background:var(--green)!important;color:#04150a!important}
+/* No floating email in header or hero. */
+.site-header a[href^="mailto:"],.hero a[href^="mailto:"],.page-hero a[href^="mailto:"]{display:none!important}
