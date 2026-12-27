@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 Sitemap: https://nextreps.app/sitemap.xml
-Sitemap: https://nextreps.app/sitemap_index.xml
+
 
 
 
