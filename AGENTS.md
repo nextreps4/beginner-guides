@@ -17,7 +17,7 @@ Guidance for any agent or developer working in this repository. Read this before
 - Rounded cards and pills everywhere (cards ~24px radius, buttons fully pill-shaped).
 - Primary buttons: bright green background with **near-black text** (`#04150a`). Never green text on a green button, never white text on the green. Ghost/secondary buttons: transparent, white text, subtle border.
 - Logo: `assets/nextreps-logo.svg` (green three-line mark on dark rounded square). Use it in the header brand on every page. Do not substitute another logo or a plain dot.
-- App screenshots (`assets/screenshot-starter.jpg`, `assets/screenshot-progress.jpg`) go in rounded phone-like cards with a subtle border and shadow. Homepage hero uses the starter screenshot; money/guide page heroes use the progress screenshot.
+- App screenshots go in rounded phone-like cards with a subtle border and shadow. Each page hero should show the current app screen that page is about, not one repeated progress image. Homepage hero uses `assets/screenshot-home.jpg`.
 - Calm and simple: generous spacing, one clear CTA per section, no clutter, no stock-photo hero diagonals, no gold/brass palette (that was the old design).
 - Shared styles live in `css/site.css`. Change design there first and apply consistently; do not add per-page inline style blocks or appended `<style>` after `</html>`.
 
