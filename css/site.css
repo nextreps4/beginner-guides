@@ -270,6 +270,8 @@ tbody tr:last-child > * { border-bottom: 0; }
 @media (max-width: 799px) {
   .hero .hero-media img { width: min(100%, 250px); }
   .crumbs + .hero .hero-media img { width: min(100%, 200px); }
+  .hero .hero-media-widget img,
+  .crumbs + .hero .hero-media-widget img { width: min(100%, 420px); }
   .hero-media img, .screenshots img { border-radius: 26px; }
 }
 
@@ -343,6 +345,8 @@ h1 { font-size: clamp(2.125rem, 1.5rem + 2.8vw, 3.6rem); }
 .crumbs + .hero { border-bottom: 1px solid var(--line); }
 .crumbs + .hero .hero-media { padding: 1.25rem; }
 .crumbs + .hero .hero-media img { width: min(100%, 180px); }
+.hero .hero-media-widget img,
+.crumbs + .hero .hero-media-widget img { width: min(100%, 420px); }
 .hero-text { padding-bottom: 2rem; }
 
 .section { padding-block: 2.75rem; }
@@ -506,7 +510,10 @@ th { font-weight: 600; }
   .hero-media { justify-self: end; padding: 2rem; }
   .crumbs + .hero { padding-block: 2.5rem; }
   .crumbs + .hero .hero-media { max-width: 25rem; padding: 1.5rem; }
+  .crumbs + .hero .hero-media-widget { max-width: 32rem; }
   .crumbs + .hero .hero-media img { width: min(100%, 220px); }
+  .hero .hero-media-widget img,
+  .crumbs + .hero .hero-media-widget img { width: min(100%, 460px); }
   .section { padding-block: 3.5rem; }
   .prose { padding-top: 3rem; }
   .creator-note {
