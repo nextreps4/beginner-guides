@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.gstatic.com; style-src 'self'; img-src 'self'; connect-src https://identitytoolkit.googleapis.com https://securetoken.googleapis.com; base-uri 'none'; form-action 'self'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#04150f">
+  <meta name="description" content="Secure account action page for NextReps.">
+  <title>Account action | NextReps</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/auth/auth.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="card" aria-labelledby="page-title">
+      <header class="brand">
+        <img class="logo" src="/assets/nextreps-logo.svg" alt="" width="48" height="48">
+        <span class="wordmark">NextReps</span>
+      </header>
+
+      <div id="status" class="status" role="status" aria-live="polite">
+        <span class="spinner" aria-hidden="true"></span>
+        <h1 id="page-title" tabindex="-1">Checking your link…</h1>
+        <p id="status-text">One moment while we check this secure link.</p>
+      </div>
+
+      <div id="action-panel" hidden>
+        <h1 id="action-title" tabindex="-1"></h1>
+        <p id="action-text"></p>
+        <p id="action-email" class="email" hidden></p>
+        <button id="action-button" class="primary" type="button"></button>
+        <p class="hint">Only continue if you asked NextReps to make this change.</p>
+      </div>
+
+      <form id="reset-form" hidden novalidate>
+        <h1 id="reset-title" tabindex="-1">Choose a new password</h1>
+        <p>Set a new password for <span id="reset-email" class="email-inline"></span>.</p>
+        <label for="new-password">New password</label>
+        <div class="password-row">
+          <input id="new-password" name="new-password" type="password" autocomplete="new-password" minlength="6" required>
+          <button id="toggle-password" class="toggle" type="button" aria-pressed="false">Show</button>
+        </div>
+        <p class="hint">Use at least 6 characters.</p>
+        <label for="confirm-password">Confirm new password</label>
+        <input id="confirm-password" name="confirm-password" type="password" autocomplete="new-password" minlength="6" required>
+        <p id="form-error" class="form-error" role="alert" hidden></p>
+        <button id="reset-button" class="primary" type="submit">Save new password</button>
+      </form>
+
+      <div id="result-panel" hidden>
+        <div id="result-icon" class="result-icon" aria-hidden="true"></div>
+        <h1 id="result-title" tabindex="-1"></h1>
+        <p id="result-text"></p>
+        <a id="continue-link" class="primary link-button" href="/" rel="noopener noreferrer" hidden>Continue</a>
+        <p class="hint">You can close this page and return to the NextReps app.</p>
+      </div>
+
+      <noscript>
+        <div class="noscript">
+          <h1>JavaScript is needed</h1>
+          <p>This secure account link needs JavaScript to work. Enable it, then open the link from your email again.</p>
+        </div>
+      </noscript>
+
+      <footer>
+        <a href="/support/" rel="noopener noreferrer">Need help? Contact support</a>
+      </footer>
+    </section>
+  </main>
+  <script type="module" src="/auth/auth.js"></script>
+</body>
+</html>
